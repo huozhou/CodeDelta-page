@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeDelta — Review every AI edit before it lands, inside VS Code</title>
+  <meta name="description" content="CodeDelta puts every AI edit from Codex, Claude Code, and any tool that writes to disk in front of you as an inline, line-by-line diff. Keep or Undo each change — stay in the loop." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CodeDelta" />
+  <meta property="og:description" content="Review every AI edit before it lands — inline, line by line, right inside VS Code." />
+  <meta property="og:image" content="https://huozhou.github.io/CodeDelta-page/assets/codedelta-demo.gif" />
+  <meta property="og:url" content="https://huozhou.github.io/CodeDelta-page/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <img src="assets/icon.png" alt="CodeDelta icon" width="28" height="28" />
+      <span>CodeDelta</span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#screenshots">Demo</a>
+      <a href="#support">Support</a>
+      <a class="nav-cta" href="https://marketplace.visualstudio.com/items?itemName=northwind.codedelta" target="_blank" rel="noopener">Install</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">VS Code Extension</span>
+        <h1>Review every <span class="accent">AI edit</span> before it lands</h1>
+        <p class="lede">Codex and Claude Code are fast — but fast isn't the same as correct. CodeDelta puts every AI change in front of you as an inline, line-by-line diff, so you decide what to <strong>Keep</strong> and what to <strong>Undo</strong>.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://marketplace.visualstudio.com/items?itemName=northwind.codedelta" target="_blank" rel="noopener">Install from Marketplace</a>
+          <a class="btn btn-ghost" href="https://github.com/huozhou/CodeDelta-page/issues" target="_blank" rel="noopener">Report an issue</a>
+        </div>
+        <p class="sub">Works with any agent that writes to disk · On by default · 5 languages</p>
+      </div>
+      <div class="hero-media">
+        <img src="assets/codedelta-demo.gif" alt="CodeDelta demo: an AI edit appears as an inline diff with Keep and Undo actions" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="why">
+      <h2>You can't fully trust the model — yet</h2>
+      <p class="section-lede">When you let an AI agent edit your project, small mistakes can slip in unnoticed:</p>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <h3>A flipped condition</h3>
+          <p>One inverted check changes behavior in ways tests may not catch.</p>
+        </div>
+        <div class="pain-card">
+          <h3>A dropped guard</h3>
+          <p>A removed null-check or early return that quietly breaks an edge case.</p>
+        </div>
+        <div class="pain-card">
+          <h3>An off-by-one</h3>
+          <p>Subtle logic drift that's hard to spot in a wall of generated code.</p>
+        </div>
+      </div>
+      <p class="why-answer">Human review is what keeps quality high. CodeDelta makes that review effortless — every AI edit becomes an inline, line-by-line diff you read, understand, and consciously keep or undo. The agent writes; you stay in the loop and decide.</p>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+      <h2>What it does</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🔍</div>
+          <h3>Inline, line-by-line diff</h3>
+          <p>Added lines highlighted in place, removed lines as ghost text, with green/red gutter bars — just like Git and Cursor. No side-by-side editor needed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✅</div>
+          <h3>Keep or Undo, your call</h3>
+          <p>Accept or revert a single change, a whole file, or every changed file at once — straight from the editor or the panel.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🗂️</div>
+          <h3>A home in the Activity Bar</h3>
+          <p>One CodeDelta panel lists every changed file and its individual changes; click to jump straight to the code.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⏭️</div>
+          <h3>Fast navigation</h3>
+          <p>Jump between changes and changed files with the toolbar or keyboard shortcuts, so review never slows you down.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔌</div>
+          <h3>Works with any agent</h3>
+          <p>No hooks, no per-agent config. If a CLI or extension writes to disk, CodeDelta catches it.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>On by default</h3>
+          <p>Review starts automatically when the editor loads. Toggle tracking anytime from the status bar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="how">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Install &amp; go</strong><span>CodeDelta starts a review session automatically and snapshots your workspace baseline.</span></li>
+        <li><strong>Let the agent work</strong><span>As Codex / Claude Code edit files, each change is diffed against the baseline in real time.</span></li>
+        <li><strong>Review inline</strong><span>Pending changes render inline and in the panel, line by line.</span></li>
+        <li><strong>Keep or Undo</strong><span>Keep accepts the change; Undo restores the original content. You stay in control.</span></li>
+      </ol>
+      <div class="keepundo">
+        <span class="ku-chip keep"><span class="dot"></span>Keep — accept the change</span>
+        <span class="ku-chip undo"><span class="dot"></span>Undo — restore the original</span>
+      </div>
+    </section>
+
+    <!-- Screenshots / Demo -->
+    <section id="screenshots" class="screenshots">
+      <h2>See it in action</h2>
+      <figure class="shot">
+        <img src="assets/codedelta-demo.gif" alt="CodeDelta reviewing an AI edit inline with Keep and Undo" loading="lazy" />
+        <figcaption>Every AI edit shows up inline — read it, then Keep or Undo.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/codedelta-config-demo.gif" alt="CodeDelta panel listing changed files and per-change actions" loading="lazy" />
+        <figcaption>The CodeDelta panel: every changed file and change in one place.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Languages -->
+    <section class="languages">
+      <h2>Available in your language</h2>
+      <div class="lang-chips">
+        <span>English</span><span>简体中文</span><span>日本語</span><span>한국어</span><span>Español</span>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support" class="support">
+      <h2>Feedback &amp; support</h2>
+      <p class="section-lede">Found a bug or have an idea? The GitHub repo is the home for all issue reporting.</p>
+      <div class="cta-row center">
+        <a class="btn btn-primary" href="https://github.com/huozhou/CodeDelta-page/issues/new" target="_blank" rel="noopener">Open a GitHub issue</a>
+        <a class="btn btn-ghost" href="https://github.com/huozhou/CodeDelta-page" target="_blank" rel="noopener">View the repository</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.png" alt="CodeDelta icon" width="22" height="22" />
+        <span>CodeDelta</span>
+      </div>
+      <nav class="footer-links">
+        <a href="https://marketplace.visualstudio.com/items?itemName=northwind.codedelta" target="_blank" rel="noopener">Marketplace</a>
+        <a href="https://github.com/huozhou/CodeDelta-page" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/huozhou/CodeDelta-page/issues" target="_blank" rel="noopener">Issues</a>
+      </nav>
+    </div>
+    <p class="copyright">Keep a human in the loop on AI-generated code.</p>
+  </footer>
+</body>
+</html>
