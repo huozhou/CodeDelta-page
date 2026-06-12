@@ -20,9 +20,9 @@ AI coding agents like **Codex** and **Claude Code** are fast — but fast isn't 
 
 ### Highlights
 
-- **Inline diff** — added lines highlighted in place, removed lines shown as ghost text, with green/red gutter bars just like Git and Cursor.
+- **Inline diff** — added lines highlighted in place, removed lines shown quietly below the change (no harsh red strikethrough), with green/red gutter bars just like Git and Cursor.
 - **Keep or Undo, your call** — accept or revert a single change, a whole file, or everything at once.
-- **A home in the Activity Bar** — one panel lists every changed file; click to jump straight to the code.
+- **A Changes panel that scales** — group changed files by folder or as a flat list (one-click toggle), files stay collapsed with a summary of which lines changed, and added/modified files are color-coded. Click to jump straight to the code.
 - **Fast navigation** — jump between changes and changed files with the toolbar or keyboard shortcuts.
 - **Works with any agent** — no hooks, no setup. If a tool writes to disk, CodeDelta catches it.
 - **On by default** — review starts automatically; toggle it anytime from the status bar.
@@ -45,9 +45,9 @@ AI coding agents like **Codex** and **Claude Code** are fast — but fast isn't 
 
 ### 核心亮点
 
-- **内联 diff** —— 新增行就地高亮，删除行以幽灵文本显示，配合左侧绿/红标记条，体验和 Git、Cursor 一致。
+- **内联 diff** —— 新增行就地高亮，删除行以柔和样式显示在改动下方（不再用刺眼的红色删除线），配合左侧绿/红标记条，体验和 Git、Cursor 一致。
 - **保留或撤销，由你决定** —— 可针对单个改动、整个文件，或一次性处理全部改动。
-- **活动栏中的专属面板** —— 一个面板列出所有改动文件，点击即可跳转到对应代码。
+- **可扩展的改动面板** —— 改动文件可按目录树或扁平列表展示（一键切换），文件默认折叠并显示"改了哪些行"的摘要，新增/修改文件用不同颜色标记，点击即可跳转到对应代码。
 - **快速导航** —— 通过工具栏或快捷键在改动之间、文件之间快速跳转。
 - **兼容任何 Agent** —— 无需 hook、无需配置，只要工具写入磁盘，CodeDelta 就能捕获。
 - **默认开启** —— 审查会自动开始，可随时从状态栏开关。
@@ -70,9 +70,9 @@ AI coding agents like **Codex** and **Claude Code** are fast — but fast isn't 
 
 ### 主な特長
 
-- **インライン diff** —— 追加行はその場でハイライト、削除行はゴーストテキストで表示。Git や Cursor と同じく緑/赤のガターバー付き。
+- **インライン diff** —— 追加行はその場でハイライト、削除行は変更箇所の下に控えめに表示（きつい赤の取り消し線は廃止）。Git や Cursor と同じく緑/赤のガターバー付き。
 - **Keep か Undo を自由に選択** —— 1 つの変更、ファイル全体、またはすべてを一括で処理。
-- **アクティビティバー内の専用パネル** —— 変更されたファイルを一覧表示し、クリックで該当コードへジャンプ。
+- **スケールする変更パネル** —— 変更ファイルをフォルダー別のツリーまたはフラットリストで表示（ワンクリック切替）、ファイルは折りたたまれ「どの行が変わったか」の要約を表示、追加/変更ファイルは色分け。クリックで該当コードへジャンプ。
 - **すばやいナビゲーション** —— ツールバーやショートカットで変更・ファイル間を移動。
 - **あらゆるエージェントに対応** —— フックも設定も不要。ディスクに書き込めば CodeDelta が検知します。
 - **デフォルトで有効** —— レビューは自動で開始。ステータスバーからいつでも切り替え可能。
@@ -95,9 +95,9 @@ AI coding agents like **Codex** and **Claude Code** are fast — but fast isn't 
 
 ### 주요 기능
 
-- **인라인 diff** —— 추가된 줄은 즉시 강조, 삭제된 줄은 고스트 텍스트로 표시. Git·Cursor처럼 초록/빨강 거터 바 제공.
+- **인라인 diff** —— 추가된 줄은 즉시 강조, 삭제된 줄은 변경 위치 아래에 은은하게 표시(거슬리는 빨강 취소선 없음). Git·Cursor처럼 초록/빨강 거터 바 제공.
 - **Keep 또는 Undo, 당신의 선택** —— 변경 하나, 파일 전체, 혹은 전체를 한 번에 처리.
-- **활동 표시줄 전용 패널** —— 변경된 모든 파일을 한 패널에서 보고 클릭으로 코드로 이동.
+- **확장되는 변경 패널** —— 변경된 파일을 폴더 트리 또는 평면 목록으로 표시(원클릭 전환), 파일은 접힌 채 "어떤 줄이 바뀌었는지" 요약 표시, 추가/수정 파일은 색상으로 구분. 클릭하면 코드로 이동.
 - **빠른 탐색** —— 툴바나 단축키로 변경 사항과 파일 사이를 이동.
 - **모든 에이전트와 호환** —— 훅도 설정도 필요 없음. 디스크에 쓰기만 하면 CodeDelta가 감지합니다.
 - **기본 활성화** —— 검토가 자동으로 시작되며, 상태 표시줄에서 언제든 전환 가능.
@@ -120,9 +120,9 @@ Los agentes de IA como **Codex** y **Claude Code** son rápidos, pero rápido no
 
 ### Lo más destacado
 
-- **Diff en línea** —— líneas añadidas resaltadas en su lugar, líneas eliminadas como texto fantasma, con barras verdes/rojas al margen igual que Git y Cursor.
+- **Diff en línea** —— líneas añadidas resaltadas en su lugar, líneas eliminadas mostradas con discreción debajo del cambio (sin tachado rojo agresivo), con barras verdes/rojas al margen igual que Git y Cursor.
 - **Keep o Undo, tú decides** —— acepta o revierte un solo cambio, un archivo entero o todo a la vez.
-- **Un espacio en la barra de actividad** —— un panel lista cada archivo modificado; haz clic para ir directo al código.
+- **Un panel de cambios que escala** —— agrupa los archivos modificados por carpeta o como lista plana (cambio con un clic), los archivos quedan plegados con un resumen de qué líneas cambiaron y los archivos añadidos/modificados se distinguen por color. Haz clic para ir directo al código.
 - **Navegación rápida** —— salta entre cambios y archivos con la barra de herramientas o atajos de teclado.
 - **Funciona con cualquier agente** —— sin hooks ni configuración. Si una herramienta escribe en disco, CodeDelta lo detecta.
 - **Activado por defecto** —— la revisión empieza automáticamente; actívala o desactívala desde la barra de estado.
