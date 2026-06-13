@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CodeDelta — Review every AI edit before it lands, inside VS Code</title>
-  <meta name="description" content="CodeDelta puts every AI edit from Codex, Claude Code, and any tool that writes to disk in front of you as an inline, line-by-line diff. Keep or Undo each change — stay in the loop." />
+  <title>CodeDelta — Review every AI edit in a dedicated panel, inside VS Code</title>
+  <meta name="description" content="CodeDelta reviews every AI edit from Codex, Claude Code, and any tool that writes to disk in a dedicated, read-only panel — never cluttering your editor. Keep or Undo each change, one block at a time." />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="CodeDelta" />
-  <meta property="og:description" content="Review every AI edit before it lands — inline, line by line, right inside VS Code." />
+  <meta property="og:description" content="A dedicated, read-only panel to review every AI edit — without ever cluttering your editor." />
   <meta property="og:image" content="https://huozhou.github.io/CodeDelta-page/assets/codedelta-demo.gif" />
   <meta property="og:url" content="https://huozhou.github.io/CodeDelta-page/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -37,8 +37,8 @@
     <section class="hero">
       <div class="hero-copy">
         <span class="badge">VS Code Extension</span>
-        <h1>Review every <span class="accent">AI edit</span> before it lands</h1>
-        <p class="lede">Codex and Claude Code are fast — but fast isn't the same as correct. CodeDelta puts every AI change in front of you as an inline, line-by-line diff, so you decide what to <strong>Keep</strong> and what to <strong>Undo</strong>.</p>
+        <h1>Review every <span class="accent">AI edit</span> in its own panel</h1>
+        <p class="lede">Codex and Claude Code are fast — but fast isn't the same as correct. CodeDelta reviews every AI change in a dedicated, read-only panel that never clutters your editor, so you decide what to <strong>Keep</strong> and what to <strong>Undo</strong> — one block at a time.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://marketplace.visualstudio.com/items?itemName=northwind.codedelta" target="_blank" rel="noopener">Install from Marketplace</a>
           <a class="btn btn-ghost" href="https://github.com/huozhou/CodeDelta-page/issues" target="_blank" rel="noopener">Report an issue</a>
@@ -46,7 +46,7 @@
         <p class="sub">Works with any agent that writes to disk · On by default · 5 languages</p>
       </div>
       <div class="hero-media">
-        <img src="assets/codedelta-demo.gif" alt="CodeDelta demo: an AI edit appears as an inline diff with Keep and Undo actions" loading="lazy" />
+        <img src="assets/codedelta-demo.gif" alt="CodeDelta demo: an AI edit reviewed in a dedicated read-only panel with per-block Keep and Undo" loading="lazy" />
       </div>
     </section>
 
@@ -68,7 +68,7 @@
           <p>Subtle logic drift that's hard to spot in a wall of generated code.</p>
         </div>
       </div>
-      <p class="why-answer">Human review is what keeps quality high. CodeDelta makes that review effortless — every AI edit becomes an inline, line-by-line diff you read, understand, and consciously keep or undo. The agent writes; you stay in the loop and decide.</p>
+      <p class="why-answer">Human review is what keeps quality high — but most review tooling fights you for space, painting decorations and markers all over the file you're editing. CodeDelta takes a different path: every AI edit is reviewed in a dedicated, read-only panel that leaves your editor untouched. You read each change in context and consciously keep or undo it. The agent writes; you stay in the loop and decide.</p>
     </section>
 
     <!-- Features -->
@@ -76,24 +76,24 @@
       <h2>What it does</h2>
       <div class="feature-grid">
         <div class="feature-card">
+          <div class="feature-icon">🪟</div>
+          <h3>A dedicated, read-only panel</h3>
+          <p>Review happens in its own panel — your working file is never touched. When you actually want to edit, one click on <strong>Edit</strong> opens the real editor.</p>
+        </div>
+        <div class="feature-card">
           <div class="feature-icon">🔍</div>
-          <h3>Inline, line-by-line diff</h3>
-          <p>Added lines highlighted in place; removed lines shown quietly below the change — no harsh red strikethrough — with green/red gutter bars just like Git and Cursor. No side-by-side editor needed.</p>
+          <h3>The whole file, in context</h3>
+          <p>See the entire file with changes highlighted in a familiar code-diff style — green/red lines, side bars, +/− markers — not just scattered fragments. With syntax highlighting.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">✅</div>
-          <h3>Keep or Undo, your call</h3>
-          <p>Accept or revert a single change, a whole file, or every changed file at once — straight from the editor or the panel.</p>
+          <h3>Keep or Undo per block</h3>
+          <p>Floating Keep/Undo chips sit right next to each change block. Handle a single block, a whole file, or every changed file at once.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🗂️</div>
-          <h3>A Changes panel that scales</h3>
-          <p>Group changed files by folder or a flat list with a one-click toggle. Files stay collapsed with a summary of which lines changed, and added/modified files are color-coded — click to jump straight to the code.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">⏭️</div>
-          <h3>Fast navigation</h3>
-          <p>Jump between changes and changed files with the toolbar or keyboard shortcuts, so review never slows you down.</p>
+          <h3>One file at a time</h3>
+          <p>The Changes list keeps your files tidy and color-coded. Click one to review it and land right on its first change; move between changes from the panel's toolbar.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🔌</div>
@@ -114,8 +114,8 @@
       <ol class="steps">
         <li><strong>Install &amp; go</strong><span>CodeDelta starts a review session automatically and snapshots your workspace baseline.</span></li>
         <li><strong>Let the agent work</strong><span>As Codex / Claude Code edit files, each change is diffed against the baseline in real time.</span></li>
-        <li><strong>Review inline</strong><span>Pending changes render inline and in the panel, line by line.</span></li>
-        <li><strong>Keep or Undo</strong><span>Keep accepts the change; Undo restores the original content. You stay in control.</span></li>
+        <li><strong>Open the Review panel</strong><span>Click a file in the Changes list to read the whole file with every change highlighted in context — block by block.</span></li>
+        <li><strong>Keep or Undo</strong><span>Keep accepts a change; Undo restores the original. Need to edit? One click on Edit opens the real file. You stay in control.</span></li>
       </ol>
       <div class="keepundo">
         <span class="ku-chip keep"><span class="dot"></span>Keep — accept the change</span>
@@ -127,8 +127,8 @@
     <section id="screenshots" class="screenshots">
       <h2>See it in action</h2>
       <figure class="shot">
-        <img src="assets/codedelta-demo.gif" alt="CodeDelta reviewing an AI edit inline with Keep and Undo" loading="lazy" />
-        <figcaption>Every AI edit shows up inline — read it, then Keep or Undo.</figcaption>
+        <img src="assets/codedelta-demo.gif" alt="CodeDelta reviewing an AI edit in a dedicated read-only panel with per-block Keep and Undo" loading="lazy" />
+        <figcaption>Every AI edit lands in a dedicated panel — read it in context, then Keep or Undo.</figcaption>
       </figure>
     </section>
 
