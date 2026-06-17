@@ -2,11 +2,17 @@
 
 # CodeDelta
 
-**A dedicated, read-only panel to review every AI edit — without ever cluttering your editor.**
+**Review every AI edit in a dedicated read-only panel — then share commits for fast, comment-driven code review.**
 
 [English](#english) · [简体中文](#简体中文) · [日本語](#日本語) · [한국어](#한국어) · [Español](#español)
 
 ![CodeDelta in action](https://huozhou.github.io/CodeDelta-page/assets/codedelta-demo.gif)
+
+_Review every AI edit in a dedicated panel — Keep or Undo, one block at a time._
+
+![CodeDelta code review](https://huozhou.github.io/CodeDelta-page/assets/codedelta-review-demo.gif)
+
+_Share commits for review — read-only, line-by-line diffs with inline comments, across repositories. (demo coming soon)_
 
 </div>
 
@@ -39,6 +45,15 @@ Most review tooling lives *inside* your editor — decorations, gutter markers, 
 2. Let your AI agent edit the project.
 3. Open the Review panel, read each change, and click **Keep** or **Undo**.
 
+### Also: lightweight code review
+
+Beyond reviewing AI edits, CodeDelta turns your local commits into a shareable review — no server, no upload.
+
+- **Share commits as one link** — pick commits, even across multiple repositories, and copy a single review link for your teammates.
+- **Read-only, line-by-line** — the reviewer opens the link and reads the diff file by file, grouped by repository, in full context.
+- **Inline comments** — leave comments on any line, just like a pull-request review.
+- **Server-less by design** — the link only carries repository IDs and commit SHAs; the diff is rebuilt from the reviewer's own clone, so your code never leaves your machines.
+
 ---
 
 ## 简体中文
@@ -67,6 +82,15 @@ Most review tooling lives *inside* your editor — decorations, gutter markers, 
 1. 安装 CodeDelta，审查自动开启。
 2. 让你的 AI 助手修改项目。
 3. 打开 Review 面板，读懂每个改动，点击 **Keep** 或 **Undo**。
+
+### 另外：轻量级代码评审（Code Review）
+
+除了审查 AI 改动，CodeDelta 还能把你本地的提交（commit）变成一个可分享的评审——无需服务器、无需上传。
+
+- **多个提交打包成一个链接** —— 选择若干提交（可跨多个仓库），复制出一条评审链接发给同事。
+- **只读、逐行查看** —— 对方打开链接后，按仓库分组、逐个文件、带完整上下文地阅读 diff。
+- **行内评论** —— 可在任意一行留下评论，就像 Pull Request 评审一样。
+- **天生无服务器** —— 链接里只带仓库 ID 和提交 SHA，diff 由对方本地的克隆重建，你的代码永远不会离开你们的机器。
 
 ---
 
@@ -97,6 +121,15 @@ Most review tooling lives *inside* your editor — decorations, gutter markers, 
 2. AI エージェントにプロジェクトを編集させます。
 3. レビューパネルを開き、各変更を読んで **Keep** または **Undo** をクリック。
 
+### さらに：軽量なコードレビュー
+
+AI 編集のレビューだけでなく、CodeDelta はローカルのコミットを共有可能なレビューに変えます —— サーバー不要、アップロード不要。
+
+- **複数コミットを 1 本のリンクに** —— コミットを（複数リポジトリにまたがっても）選んで、チーム向けに 1 つのレビューリンクをコピー。
+- **読み取り専用・行単位** —— レビュアーはリンクを開き、リポジトリごとにまとめられた diff をファイル単位・フル文脈で読めます。
+- **インラインコメント** —— Pull Request レビューのように、どの行にもコメントを残せます。
+- **設計上サーバーレス** —— リンクが運ぶのはリポジトリ ID とコミット SHA だけ。diff はレビュアー自身のクローンから再構築されるため、コードがあなたたちのマシンを離れることはありません。
+
 ---
 
 ## 한국어
@@ -126,6 +159,15 @@ Most review tooling lives *inside* your editor — decorations, gutter markers, 
 2. AI 에이전트가 프로젝트를 편집하게 하세요.
 3. 검토 패널을 열어 각 변경을 읽고 **Keep** 또는 **Undo** 를 클릭하세요.
 
+### 덤: 가벼운 코드 리뷰
+
+AI 변경 검토를 넘어, CodeDelta는 로컬 커밋을 공유 가능한 리뷰로 바꿔 줍니다 —— 서버도, 업로드도 필요 없습니다.
+
+- **여러 커밋을 하나의 링크로** —— 여러 저장소에 걸친 커밋도 골라, 팀에게 보낼 단 하나의 리뷰 링크를 복사하세요.
+- **읽기 전용, 한 줄씩** —— 리뷰어는 링크를 열어 저장소별로 묶인 diff를 파일 단위로, 전체 맥락과 함께 읽습니다.
+- **인라인 코멘트** —— Pull Request 리뷰처럼 어떤 줄에도 코멘트를 남길 수 있습니다.
+- **태생적으로 서버리스** —— 링크에는 저장소 ID와 커밋 SHA만 담깁니다. diff는 리뷰어 본인의 클론에서 재구성되므로, 코드는 결코 여러분의 머신을 벗어나지 않습니다.
+
 ---
 
 ## Español
@@ -154,6 +196,15 @@ La mayoría de las herramientas de revisión viven *dentro* de tu editor: decora
 1. Instala CodeDelta —— la revisión empieza automáticamente.
 2. Deja que tu agente de IA edite el proyecto.
 3. Abre el panel de revisión, lee cada cambio y haz clic en **Keep** o **Undo**.
+
+### Además: revisión de código ligera
+
+Más allá de revisar las ediciones de la IA, CodeDelta convierte tus commits locales en una revisión que puedes compartir —— sin servidor, sin subir nada.
+
+- **Varios commits en un solo enlace** —— elige commits, incluso de varios repositorios, y copia un único enlace de revisión para tu equipo.
+- **Solo lectura, línea por línea** —— quien revisa abre el enlace y lee el diff archivo por archivo, agrupado por repositorio y con todo el contexto.
+- **Comentarios en línea** —— deja comentarios en cualquier línea, igual que en la revisión de un pull request.
+- **Sin servidor por diseño** —— el enlace solo lleva IDs de repositorio y SHAs de commit; el diff se reconstruye desde el propio clon de quien revisa, así que tu código nunca sale de vuestras máquinas.
 
 ---
 
