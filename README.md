@@ -20,191 +20,191 @@ _Share commits for review — read-only, line-by-line diffs with inline comments
 
 ## English
 
-### Stay in control of AI-generated code
+### Whether code is right still comes down to a human reading it
 
-AI coding agents like **Codex** and **Claude Code** are fast — but fast isn't the same as correct. A flipped condition or a dropped guard clause can slip in unnoticed and reach production.
+It doesn't matter if the code was **written by AI** or **by a teammate** — before it lands on the main branch and ships to production, only one thing truly has your back: **someone actually read it and caught the problems.**
 
-**CodeDelta gives every AI edit its own review space.** Instead of painting changes all over the file you're working in, it opens a clean, **read-only Review panel** where you read each change in context and consciously **Keep** or **Undo** it — one block at a time. The agent writes the code; you stay in the loop and decide what stays.
+CodeDelta nails that one thing across the two situations where it matters most — **reviewing AI edits**, and **reviewing your teammates' code**.
 
-### Why a dedicated panel?
+### Situation 1: AI is fast, but the diff it hands you is rough
 
-Most review tooling lives *inside* your editor — decorations, gutter markers, and ghost text layered onto the very file you're editing. It works, but it's noisy and gets in the way. CodeDelta keeps review and editing apart: **your real editor stays untouched**, and every change is reviewed in its own panel. When you actually want to edit, one click takes you to the real file.
+**Codex and Claude Code rewrite half a file in seconds — but the way they show you the changes just isn't good enough.** Which lines changed, why, whether a key guard clause got quietly dropped or a condition flipped — it's often a blur. The thing that actually catches this is human review, yet you can't realistically read line by line once the agent has smeared edits across the whole project.
 
-### Highlights
+**CodeDelta gives every AI edit its own review bench.** Instead of painting changes onto the file you're editing, it opens a clean, **read-only Review panel** that shows each change in full context, so all you have to do is make one call: **Keep** or **Undo**.
 
-- **A read-only Review panel** — review never touches your working file. Want to edit? One click on **Edit** opens the real editor.
-- **The whole file, in context** — see the entire file with changes highlighted in a familiar code-diff style (green/red lines, side bars, +/− markers), not just scattered fragments.
-- **Keep or Undo per change block** — floating Keep/Undo chips sit right next to each change. Handle a single block, a whole file, or everything at once.
-- **One file at a time** — click a file in the Changes list and land right on its first change; move between changes from the panel's toolbar.
-- **Works with any agent** — no hooks, no setup. If a tool writes to disk, CodeDelta catches it.
-- **On by default** — review starts automatically; toggle it anytime from the status bar.
+- **A read-only panel that never touches your working file** — want to edit? One click on **Edit** drops you into the real editor.
+- **The whole file, in context** — a familiar diff style (green/red lines, side bars, +/− markers), not scattered fragments.
+- **Decide block by block** — a single block, a whole file, or everything at once; the Keep/Undo chips sit right next to each change.
+- **Works with any agent, on by default** — no hooks, no setup. If a tool writes to disk, CodeDelta catches it.
+
+### Situation 2: turn "watching a screen share" into "hunting for problems yourself"
+
+**Team review often goes like this: hop on a video call, the author shares their screen and reads the code out loud, and you just passively follow along.** Want to stop and chew on one section, jump elsewhere to cross-check, or pin a question to a specific line? You can't — and that's exactly how bugs slip past everyone.
+
+**CodeDelta puts review back on your own terms.** Pick the commits you want reviewed, generate **one share link**, and send it to a teammate. They open it right inside **VS Code** and review actively — grouped by repository, file by file, line by line — and **leave a comment on any line**, just like a pull request.
+
+- **Pick commits, send a link** — choose any commits (across multiple repositories) and copy a single link.
+- **Active, line-by-line, cross-referenceable** — no one else's cursor dragging you around; you set the pace.
+- **Inline comments** — pin a question precisely to the line it's about.
+- **Your code never leaves your machines** — it just has to be **Git-managed** with a local clone; the link carries only repository IDs and commit SHAs, and the diff is rebuilt locally — **no server, code stays put.**
 
 ### Get started
 
-1. Install CodeDelta — review starts automatically.
-2. Let your AI agent edit the project.
-3. Open the Review panel, read each change, and click **Keep** or **Undo**.
-
-### Also: lightweight code review
-
-Beyond reviewing AI edits, CodeDelta turns your local commits into a shareable review — no server, no upload.
-
-- **Share commits as one link** — pick commits, even across multiple repositories, and copy a single review link for your teammates.
-- **Read-only, line-by-line** — the reviewer opens the link and reads the diff file by file, grouped by repository, in full context.
-- **Inline comments** — leave comments on any line, just like a pull-request review.
-- **Server-less by design** — the link only carries repository IDs and commit SHAs; the diff is rebuilt from the reviewer's own clone, so your code never leaves your machines.
+1. Install CodeDelta — review of AI edits starts automatically.
+2. Let your AI agent edit the project, then **Keep** / **Undo** block by block in the Review panel.
+3. Want to review with a teammate? Pick the commits, copy the share link, and send it — they open it in VS Code and comment line by line.
 
 ---
 
 ## 简体中文
 
-### 掌控 AI 生成的每一行代码
+### 代码到底对不对，最后还得人来看
 
-**Codex**、**Claude Code** 这类 AI 编程助手很快，但快不等于对。一个写反的条件、一句被删掉的判断，都可能悄悄溜进代码、最终带到线上。
+无论代码是 **AI 写的**，还是**队友写的**，在它合进主干、发到线上之前，真正能兜底的只有一件事：**有人认真看过、挑得出问题**。
 
-**CodeDelta 为每一处 AI 改动准备了一块专属的审查空间。** 它不会把改动涂满你正在编辑的文件，而是打开一个干净的**只读 Review 面板**，让你在上下文中读懂每个改动，并逐块主动选择**保留（Keep）**或**撤销（Undo）**。AI 负责写代码，你来决定哪些能留下。
+CodeDelta 就把这件事做透，覆盖两个最常见的场景——**审查 AI 的改动**，和**评审团队成员的代码**。
 
-### 为什么用独立面板？
+### 场景一：AI 写得飞快，但它给你的 diff 太糙了
 
-大多数审查工具是把标记画进你的编辑器——装饰、行号槽标记、行间幽灵文本，全都叠在你正在编辑的那份文件上。能用，但很吵、很碍事。CodeDelta 把审查和编辑彻底分开：**你的真实编辑器保持原样**，所有改动都在独立面板里审查；真要动手改时，一键就能跳进原文件。
+**Codex、Claude Code 几秒钟就改完一片文件，可它们呈现改动的方式实在不行。** 改了哪些地方、为什么这么改、有没有顺手删掉一句关键判断、把某个条件写反——经常是一团模糊。能真正兜底的是人工 review，但你又不可能在 AI 把改动涂满整个工程时，硬着头皮逐行去翻。
 
-### 核心亮点
+**CodeDelta 给每一处 AI 改动一块专属的审查台。** 它不在你正在编辑的文件上乱涂，而是打开一个干净的**只读 Review 面板**，带完整上下文逐块呈现，你只需要做一个判断：**保留（Keep）**，还是**撤销（Undo）**。
 
-- **只读 Review 面板** —— 审查全程不碰你正在用的文件。想改？点一下 **Edit** 就进入真正的编辑器。
-- **整份文件、带上下文** —— 展示完整文件，改动以熟悉的代码 diff 风格高亮（绿/红整行、侧边色条、+/− 标记），而不是零碎的片段。
-- **按改动块保留或撤销** —— 悬浮的 Keep/Undo 贴片就在每处改动旁边，可处理单个块、整个文件，或一次性全部。
-- **一次只看一个文件** —— 在改动列表点某个文件，直接落到它的第一处改动；用面板顶部工具栏在改动之间跳转。
-- **兼容任何 Agent** —— 无需 hook、无需配置，只要工具写入磁盘，CodeDelta 就能捕获。
-- **默认开启** —— 审查会自动开始，可随时从状态栏开关。
+- **只读面板，绝不碰你的工作文件** —— 想动手改？点一下 **Edit** 立刻跳进真正的编辑器。
+- **整份文件、带上下文** —— 熟悉的 diff 风格高亮（绿/红整行、侧边色条、+/− 标记），不是零碎的片段。
+- **逐块拍板** —— 单个改动块、整个文件、还是一次性全部，悬浮的 Keep/Undo 就在改动旁边。
+- **兼容任何 Agent，默认开启** —— 无需 hook、无需配置，只要工具写入磁盘就能捕获。
+
+### 场景二：把「开会看代码」变成「自己动手找问题」
+
+**团队 review 常常是这样的：拉个视频会议，作者共享屏幕一行行念，你只能被动地跟着看。** 想停下来反复琢磨某一段、跳到别处对照、把疑问标在具体某一行——统统做不到，问题就这么从眼皮底下溜走了。
+
+**CodeDelta 让 review 回到你自己的节奏。** 把需要 review 的提交挑出来，生成**一条分享链接**发给同事；对方在自己的 **VS Code** 里打开，按仓库分组、逐个文件、逐行地主动审阅，并能**在任意一行留下评论**，就像 Pull Request 一样。
+
+- **挑提交、发链接** —— 选若干 commit（可跨多个仓库），复制一条链接即可。
+- **主动、逐行、可对照** —— 不再被别人的光标牵着走，节奏由你掌控。
+- **行内评论** —— 把疑问精确地钉在某一行。
+- **代码不出本地** —— 前提是代码用 **Git 管理**、本地有这份克隆；链接里只带仓库 ID 和 commit SHA，diff 由对方本地重建，**无需服务器，代码永远不离开你们的机器**。
 
 ### 快速上手
 
-1. 安装 CodeDelta，审查自动开启。
-2. 让你的 AI 助手修改项目。
-3. 打开 Review 面板，读懂每个改动，点击 **Keep** 或 **Undo**。
-
-### 另外：轻量级代码评审（Code Review）
-
-除了审查 AI 改动，CodeDelta 还能把你本地的提交（commit）变成一个可分享的评审——无需服务器、无需上传。
-
-- **多个提交打包成一个链接** —— 选择若干提交（可跨多个仓库），复制出一条评审链接发给同事。
-- **只读、逐行查看** —— 对方打开链接后，按仓库分组、逐个文件、带完整上下文地阅读 diff。
-- **行内评论** —— 可在任意一行留下评论，就像 Pull Request 评审一样。
-- **天生无服务器** —— 链接里只带仓库 ID 和提交 SHA，diff 由对方本地的克隆重建，你的代码永远不会离开你们的机器。
+1. 安装 CodeDelta，AI 改动的审查自动开启。
+2. 让 AI 助手修改项目，在 Review 面板里逐块 **Keep** / **Undo**。
+3. 想和同事 review？挑出提交、复制分享链接发出去；对方在 VS Code 里打开、逐行评论。
 
 ---
 
 ## 日本語
 
-### AI が生成したコードを、あなたの手で確認
+### コードが正しいかどうかは、結局「人が読む」ことで決まる
 
-**Codex** や **Claude Code** などの AI コーディングエージェントは高速ですが、速いことと正しいことは別物です。反転した条件式や削除されたガード節が、気づかぬうちに本番環境まで届くこともあります。
+そのコードが **AI が書いた**ものでも、**チームメイトが書いた**ものでも関係ありません。main ブランチに入り、本番へ出ていく前に、本当に頼れるのはただ一つ —— **誰かがちゃんと読み、問題を見つけた**という事実です。
 
-**CodeDelta は、すべての AI 編集に専用のレビュー空間を与えます。** 編集中のファイルに変更を塗り重ねるのではなく、クリーンな**読み取り専用のレビューパネル**を開き、各変更を文脈の中で読み、ブロック単位で **Keep（保持）** か **Undo（取り消し）** を意識的に選べます。コードを書くのは AI、何を残すかを決めるのはあなたです。
+CodeDelta は、それが最も重要になる 2 つの場面でこの一点を磨き込みます —— **AI の編集をレビューする**ことと、**チームメイトのコードをレビューする**ことです。
 
-### なぜ専用パネルなのか？
+### 場面 1：AI は速い。でも見せてくる diff が雑すぎる
 
-多くのレビューツールはエディター*の中*に存在します。装飾、ガターのマーカー、ゴーストテキストが、まさに編集中のファイルに重ねられます。機能はしますが、雑然として邪魔になります。CodeDelta はレビューと編集を切り離します。**本物のエディターはそのまま**で、すべての変更は専用パネルでレビュー。実際に編集したくなったら、ワンクリックで本物のファイルへ。
+**Codex も Claude Code も数秒でファイルを書き換えますが、その変更の見せ方がまるで足りていません。** どの行が、なぜ変わったのか、重要なガード節がこっそり消えていないか、条件が反転していないか —— たいていぼんやりしたままです。これを本当に食い止めるのは人のレビューですが、AI がプロジェクト全体に変更を塗り広げた後では、現実的に一行ずつ読むのは不可能です。
 
-### 主な特長
+**CodeDelta は、すべての AI 編集に専用のレビュー台を用意します。** 編集中のファイルに塗り重ねるのではなく、クリーンな**読み取り専用のレビューパネル**を開いて各変更を完全な文脈で示すので、あなたがするのはたった一つの判断 —— **Keep** か **Undo** だけです。
 
-- **読み取り専用のレビューパネル** —— レビューは作業中のファイルに一切触れません。編集したい？ **Edit** をクリックすれば本物のエディターが開きます。
-- **ファイル全体を文脈つきで** —— 変更を慣れ親しんだコード diff スタイル（緑/赤の行、サイドバー、+/− マーカー）でハイライトしたファイル全体を表示。断片だけではありません。
-- **変更ブロックごとに Keep か Undo** —— 浮かぶ Keep/Undo チップが各変更のすぐ隣に。1 つのブロック、ファイル全体、またはすべてを一括で処理。
-- **一度に 1 ファイル** —— 変更リストでファイルをクリックすると、その最初の変更に直行。パネルのツールバーで変更間を移動。
-- **あらゆるエージェントに対応** —— フックも設定も不要。ディスクに書き込めば CodeDelta が検知します。
-- **デフォルトで有効** —— レビューは自動で開始。ステータスバーからいつでも切り替え可能。
+- **作業ファイルに一切触れない読み取り専用パネル** —— 編集したい？ **Edit** をワンクリックで本物のエディターへ。
+- **ファイル全体を文脈つきで** —— 慣れ親しんだ diff スタイル（緑/赤の行、サイドバー、+/− マーカー）。断片ではありません。
+- **ブロック単位で判断** —— 1 ブロック、ファイル全体、または一括で。Keep/Undo は各変更のすぐ隣に。
+- **あらゆるエージェントに対応・デフォルトで有効** —— フックも設定も不要。ディスクに書き込めば検知します。
+
+### 場面 2：「画面共有を眺める」を「自分で問題を探す」に変える
+
+**チームのレビューはよくこうなります：ビデオ会議に入り、作者が画面を共有してコードを読み上げ、あなたはただ受け身でついていくだけ。** 一か所を立ち止まってじっくり考えたい、別の場所へ飛んで照らし合わせたい、ある行に疑問をピン留めしたい —— どれもできず、バグはそうやって全員の目をすり抜けます。
+
+**CodeDelta はレビューをあなた自身のペースに取り戻します。** レビューしたいコミットを選んで**1 本の共有リンク**を生成し、チームメイトに送るだけ。相手は **VS Code** の中で開き、リポジトリごと・ファイルごと・行ごとに能動的にレビューし、**どの行にもコメント**を残せます。Pull Request と同じ感覚です。
+
+- **コミットを選んでリンクを送る** —— 複数リポジトリにまたがるコミットも選び、1 本のリンクをコピーするだけ。
+- **能動的・行単位・照合できる** —— 他人のカーソルに引きずられず、ペースはあなたが握ります。
+- **インラインコメント** —— 疑問をその行に正確にピン留め。
+- **コードはマシンから出ない** —— 必要なのはコードが **Git 管理**され、ローカルにクローンがあることだけ。リンクが運ぶのはリポジトリ ID とコミット SHA のみで、diff はローカルで再構築されます —— **サーバー不要、コードはそのまま。**
 
 ### 使い方
 
-1. CodeDelta をインストール —— レビューは自動で始まります。
-2. AI エージェントにプロジェクトを編集させます。
-3. レビューパネルを開き、各変更を読んで **Keep** または **Undo** をクリック。
-
-### さらに：軽量なコードレビュー
-
-AI 編集のレビューだけでなく、CodeDelta はローカルのコミットを共有可能なレビューに変えます —— サーバー不要、アップロード不要。
-
-- **複数コミットを 1 本のリンクに** —— コミットを（複数リポジトリにまたがっても）選んで、チーム向けに 1 つのレビューリンクをコピー。
-- **読み取り専用・行単位** —— レビュアーはリンクを開き、リポジトリごとにまとめられた diff をファイル単位・フル文脈で読めます。
-- **インラインコメント** —— Pull Request レビューのように、どの行にもコメントを残せます。
-- **設計上サーバーレス** —— リンクが運ぶのはリポジトリ ID とコミット SHA だけ。diff はレビュアー自身のクローンから再構築されるため、コードがあなたたちのマシンを離れることはありません。
+1. CodeDelta をインストール —— AI 編集のレビューは自動で始まります。
+2. AI エージェントにプロジェクトを編集させ、レビューパネルでブロックごとに **Keep** / **Undo**。
+3. チームでレビューしたい？ コミットを選び、共有リンクをコピーして送るだけ —— 相手は VS Code で開いて行ごとにコメントします。
 
 ---
 
 ## 한국어
 
-### AI가 생성한 코드를 직접 검토하세요
+### 코드가 맞는지는 결국 사람이 읽어야 판가름 납니다
 
-**Codex**, **Claude Code** 같은 AI 코딩 에이전트는 빠르지만, 빠른 것이 곧 정확한 것은 아닙니다. 뒤집힌 조건문이나 빠진 가드 절이 눈치채지 못한 사이 프로덕션까지 도달할 수 있습니다.
+코드를 **AI가 작성**했든 **팀원이 작성**했든 상관없습니다. main 브랜치에 들어가 프로덕션으로 나가기 전, 진짜로 당신을 지켜 주는 건 단 하나 —— **누군가 제대로 읽고 문제를 잡아냈다**는 사실입니다.
 
-**CodeDelta는 모든 AI 변경에 전용 검토 공간을 제공합니다.** 작업 중인 파일에 변경을 덧칠하는 대신, 깨끗한 **읽기 전용 검토 패널**을 열어 각 변경을 맥락 속에서 읽고 블록 단위로 **Keep(유지)** 또는 **Undo(되돌리기)** 를 직접 선택하게 합니다. 코드는 AI가 작성하고, 무엇을 남길지는 당신이 결정합니다.
+CodeDelta는 그 한 가지가 가장 중요한 두 상황에서 이를 확실히 해냅니다 —— **AI 편집 검토**, 그리고 **팀원 코드 리뷰**입니다.
 
-### 왜 전용 패널인가요?
+### 상황 1: AI는 빠르지만, 보여 주는 diff는 너무 거칩니다
 
-대부분의 검토 도구는 에디터 *안에* 존재합니다. 데코레이션, 거터 마커, 고스트 텍스트가 바로 편집 중인 파일 위에 겹쳐집니다. 동작은 하지만 산만하고 방해가 됩니다. CodeDelta는 검토와 편집을 분리합니다. **실제 에디터는 그대로 두고**, 모든 변경은 전용 패널에서 검토합니다. 정말 편집하고 싶을 때는 클릭 한 번으로 실제 파일로 이동합니다.
+**Codex와 Claude Code는 몇 초 만에 파일 절반을 다시 쓰지만, 변경을 보여 주는 방식이 영 부족합니다.** 어떤 줄이 왜 바뀌었는지, 핵심 가드 절이 슬그머니 사라졌는지, 조건이 뒤집혔는지 —— 대개 흐릿합니다. 이를 진짜로 잡아내는 건 사람의 리뷰지만, AI가 프로젝트 전체에 변경을 발라 놓은 뒤 한 줄씩 읽기란 현실적으로 불가능합니다.
 
-### 주요 기능
+**CodeDelta는 모든 AI 편집에 전용 검토대를 마련합니다.** 작업 중인 파일에 덧칠하는 대신, 깨끗한 **읽기 전용 검토 패널**을 열어 각 변경을 완전한 맥락으로 보여 주므로, 당신은 단 하나만 결정하면 됩니다 —— **Keep** 또는 **Undo**.
 
-- **읽기 전용 검토 패널** —— 검토는 작업 파일을 전혀 건드리지 않습니다. 편집하고 싶다면 **Edit** 클릭으로 실제 에디터가 열립니다.
-- **파일 전체를 맥락과 함께** —— 익숙한 코드 diff 스타일(초록/빨강 줄, 사이드 바, +/− 마커)로 변경을 강조한 파일 전체를 표시. 흩어진 조각이 아닙니다.
-- **변경 블록별 Keep 또는 Undo** —— 떠 있는 Keep/Undo 칩이 각 변경 바로 옆에. 블록 하나, 파일 전체, 혹은 전체를 한 번에 처리.
-- **한 번에 한 파일** —— 변경 목록에서 파일을 클릭하면 첫 변경으로 바로 이동. 패널 툴바로 변경 사이를 이동.
-- **모든 에이전트와 호환** —— 훅도 설정도 필요 없음. 디스크에 쓰기만 하면 CodeDelta가 감지합니다.
-- **기본 활성화** —— 검토가 자동으로 시작되며, 상태 표시줄에서 언제든 전환 가능.
+- **작업 파일을 전혀 건드리지 않는 읽기 전용 패널** —— 편집하고 싶다면 **Edit** 클릭 한 번으로 실제 에디터로.
+- **파일 전체를 맥락과 함께** —— 익숙한 diff 스타일(초록/빨강 줄, 사이드 바, +/− 마커). 흩어진 조각이 아닙니다.
+- **블록 단위로 결정** —— 블록 하나, 파일 전체, 또는 한 번에 전부. Keep/Undo는 각 변경 바로 옆에.
+- **모든 에이전트와 호환, 기본 활성화** —— 훅도 설정도 불필요. 디스크에 쓰면 감지합니다.
+
+### 상황 2: '화면 공유 지켜보기'를 '직접 문제 찾기'로
+
+**팀 리뷰는 흔히 이렇습니다: 화상 회의에 들어가면 작성자가 화면을 공유하며 코드를 읽어 주고, 당신은 그저 수동적으로 따라갑니다.** 한 부분에서 멈춰 곱씹고, 다른 곳으로 건너뛰어 대조하고, 특정 줄에 의문을 핀으로 꽂고 싶어도 —— 모두 불가능하고, 버그는 그렇게 모두의 눈을 빠져나갑니다.
+
+**CodeDelta는 리뷰를 당신의 페이스로 되돌립니다.** 리뷰할 커밋을 골라 **하나의 공유 링크**를 만들어 팀원에게 보내세요. 상대는 자신의 **VS Code** 안에서 열어 저장소별·파일별·줄별로 능동적으로 검토하고, **어떤 줄에든 코멘트**를 남깁니다. Pull Request와 똑같습니다.
+
+- **커밋 고르고 링크 전송** —— 여러 저장소에 걸친 커밋도 골라 링크 하나만 복사.
+- **능동적·줄 단위·대조 가능** —— 남의 커서에 끌려다니지 않고, 페이스는 당신이 잡습니다.
+- **인라인 코멘트** —— 의문을 바로 그 줄에 정확히 핀으로.
+- **코드는 머신을 벗어나지 않습니다** —— 코드가 **Git으로 관리**되고 로컬에 클론만 있으면 됩니다. 링크에는 저장소 ID와 커밋 SHA만 담기고 diff는 로컬에서 재구성됩니다 —— **서버 불필요, 코드는 그대로.**
 
 ### 시작하기
 
-1. CodeDelta 설치 —— 검토가 자동으로 시작됩니다.
-2. AI 에이전트가 프로젝트를 편집하게 하세요.
-3. 검토 패널을 열어 각 변경을 읽고 **Keep** 또는 **Undo** 를 클릭하세요.
-
-### 덤: 가벼운 코드 리뷰
-
-AI 변경 검토를 넘어, CodeDelta는 로컬 커밋을 공유 가능한 리뷰로 바꿔 줍니다 —— 서버도, 업로드도 필요 없습니다.
-
-- **여러 커밋을 하나의 링크로** —— 여러 저장소에 걸친 커밋도 골라, 팀에게 보낼 단 하나의 리뷰 링크를 복사하세요.
-- **읽기 전용, 한 줄씩** —— 리뷰어는 링크를 열어 저장소별로 묶인 diff를 파일 단위로, 전체 맥락과 함께 읽습니다.
-- **인라인 코멘트** —— Pull Request 리뷰처럼 어떤 줄에도 코멘트를 남길 수 있습니다.
-- **태생적으로 서버리스** —— 링크에는 저장소 ID와 커밋 SHA만 담깁니다. diff는 리뷰어 본인의 클론에서 재구성되므로, 코드는 결코 여러분의 머신을 벗어나지 않습니다.
+1. CodeDelta 설치 —— AI 편집 검토가 자동으로 시작됩니다.
+2. AI 에이전트가 프로젝트를 편집하게 하고, 검토 패널에서 블록별로 **Keep** / **Undo**.
+3. 팀원과 리뷰하고 싶다면? 커밋을 고르고 공유 링크를 복사해 보내세요 —— 상대는 VS Code에서 열어 줄별로 코멘트합니다.
 
 ---
 
 ## Español
 
-### Mantén el control del código generado por IA
+### Que el código sea correcto, al final, depende de que alguien lo lea
 
-Los agentes de IA como **Codex** y **Claude Code** son rápidos, pero rápido no significa correcto. Una condición invertida o una cláusula de guarda eliminada puede colarse sin que lo notes y llegar a producción.
+No importa si lo escribió **la IA** o **un compañero**: antes de que llegue a la rama principal y salga a producción, solo una cosa te respalda de verdad —— **que alguien lo haya leído y haya encontrado los problemas.**
 
-**CodeDelta le da a cada edición de la IA su propio espacio de revisión.** En lugar de pintar los cambios por todo el archivo en el que trabajas, abre un **panel de revisión de solo lectura** y limpio donde lees cada cambio en su contexto y decides conscientemente si **Keep (conservar)** o **Undo (deshacer)** — bloque por bloque. La IA escribe el código; tú decides qué se queda.
+CodeDelta clava justo eso en las dos situaciones donde más importa —— **revisar las ediciones de la IA** y **revisar el código de tu equipo**.
 
-### ¿Por qué un panel dedicado?
+### Situación 1: la IA es rápida, pero el diff que te entrega es tosco
 
-La mayoría de las herramientas de revisión viven *dentro* de tu editor: decoraciones, marcadores en el margen y texto fantasma superpuestos al mismo archivo que editas. Funciona, pero es ruidoso y estorba. CodeDelta separa la revisión de la edición: **tu editor real queda intacto** y cada cambio se revisa en su propio panel. Cuando de verdad quieras editar, un clic te lleva al archivo real.
+**Codex y Claude Code reescriben medio archivo en segundos, pero la forma en que te muestran los cambios no da la talla.** Qué líneas cambiaron, por qué, si se cayó sin querer una cláusula de guarda o se invirtió una condición —— suele ser un borrón. Lo que de verdad atrapa esto es la revisión humana, pero no puedes leer línea por línea cuando el agente ya untó cambios por todo el proyecto.
 
-### Lo más destacado
+**CodeDelta le da a cada edición de la IA su propia mesa de revisión.** En lugar de pintar sobre el archivo que editas, abre un **panel de revisión de solo lectura** y limpio que muestra cada cambio en contexto completo, así solo tienes que tomar una decisión: **Keep** o **Undo**.
 
-- **Un panel de revisión de solo lectura** —— la revisión nunca toca tu archivo de trabajo. ¿Quieres editar? Un clic en **Edit** abre el editor real.
-- **El archivo completo, en contexto** —— ve todo el archivo con los cambios resaltados en un estilo de diff familiar (líneas verdes/rojas, barras laterales, marcas +/−), no solo fragmentos sueltos.
-- **Keep o Undo por bloque de cambio** —— chips flotantes de Keep/Undo justo al lado de cada cambio. Maneja un solo bloque, un archivo entero o todo a la vez.
-- **Un archivo a la vez** —— haz clic en un archivo de la lista de cambios y aterriza en su primer cambio; navega entre cambios con la barra de herramientas del panel.
-- **Funciona con cualquier agente** —— sin hooks ni configuración. Si una herramienta escribe en disco, CodeDelta lo detecta.
-- **Activado por defecto** —— la revisión empieza automáticamente; actívala o desactívala desde la barra de estado.
+- **Un panel de solo lectura que nunca toca tu archivo de trabajo** —— ¿quieres editar? Un clic en **Edit** te lleva al editor real.
+- **El archivo completo, en contexto** —— un estilo de diff familiar (líneas verdes/rojas, barras laterales, marcas +/−), no fragmentos sueltos.
+- **Decide bloque por bloque** —— un bloque, un archivo entero o todo a la vez; los chips Keep/Undo están justo al lado de cada cambio.
+- **Funciona con cualquier agente, activado por defecto** —— sin hooks ni configuración. Si una herramienta escribe en disco, lo detecta.
+
+### Situación 2: convierte "mirar una pantalla compartida" en "buscar problemas tú mismo"
+
+**La revisión en equipo suele ser así: entras a una videollamada, el autor comparte pantalla y lee el código en voz alta, y tú solo sigues pasivamente.** ¿Quieres detenerte a rumiar una sección, saltar a otro sitio para contrastar o fijar una duda en una línea concreta? No puedes —— y así es exacto como los errores se les escapan a todos.
+
+**CodeDelta devuelve la revisión a tu propio ritmo.** Elige los commits que quieres revisar, genera **un enlace para compartir** y envíaselo a un compañero. Lo abre dentro de **VS Code** y revisa de forma activa —— agrupado por repositorio, archivo por archivo, línea por línea —— y **deja un comentario en cualquier línea**, igual que en un pull request.
+
+- **Elige commits, envía un enlace** —— escoge commits (incluso de varios repositorios) y copia un único enlace.
+- **Activo, línea por línea, contrastable** —— sin el cursor de otra persona arrastrándote; tú marcas el ritmo.
+- **Comentarios en línea** —— fija la duda exactamente en la línea que le corresponde.
+- **Tu código nunca sale de vuestras máquinas** —— solo tiene que estar **gestionado con Git** y con un clon local; el enlace lleva solo IDs de repositorio y SHAs de commit, y el diff se reconstruye en local —— **sin servidor, el código se queda donde está.**
 
 ### Empezar
 
-1. Instala CodeDelta —— la revisión empieza automáticamente.
-2. Deja que tu agente de IA edite el proyecto.
-3. Abre el panel de revisión, lee cada cambio y haz clic en **Keep** o **Undo**.
-
-### Además: revisión de código ligera
-
-Más allá de revisar las ediciones de la IA, CodeDelta convierte tus commits locales en una revisión que puedes compartir —— sin servidor, sin subir nada.
-
-- **Varios commits en un solo enlace** —— elige commits, incluso de varios repositorios, y copia un único enlace de revisión para tu equipo.
-- **Solo lectura, línea por línea** —— quien revisa abre el enlace y lee el diff archivo por archivo, agrupado por repositorio y con todo el contexto.
-- **Comentarios en línea** —— deja comentarios en cualquier línea, igual que en la revisión de un pull request.
-- **Sin servidor por diseño** —— el enlace solo lleva IDs de repositorio y SHAs de commit; el diff se reconstruye desde el propio clon de quien revisa, así que tu código nunca sale de vuestras máquinas.
+1. Instala CodeDelta —— la revisión de las ediciones de la IA empieza automáticamente.
+2. Deja que tu agente de IA edite el proyecto y haz **Keep** / **Undo** bloque por bloque en el panel de revisión.
+3. ¿Quieres revisar con un compañero? Elige los commits, copia el enlace para compartir y envíalo —— lo abre en VS Code y comenta línea por línea.
 
 ---
 
